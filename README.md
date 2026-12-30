@@ -2,7 +2,7 @@
 
 I’m a **full-stack developer** based in Tamil Nadu, India. I build web applications with **React, TypeScript, Java and Spring Boot**.
 
-At Pranion Technology, I’ve worked on a travel booking app and an insurance renewal portal. I also cut CI/CD build times by **40%** by tuning build scripts and environment settings.
+I’ve worked on a travel booking app and an insurance renewal portal. I also cut CI/CD build times by **40%** by tuning build scripts and environment settings.
 
 ## Projects you can explore
 
